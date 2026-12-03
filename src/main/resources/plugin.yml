@@ -1,0 +1,13 @@
+name: Logowanie
+version: 1.0.0
+main: pl.logowanie.Logowanie
+api-version: '1.21'
+commands:
+  login: { description: Logowanie, aliases: [l] }
+  register: { description: Rejestracja, aliases: [reg] }
+  premium: { description: Wlacza lub wylacza autologowanie premium }
+  changepassword: { description: Zmiana hasla, aliases: [zmienhaslo] }
+  logout: { description: Wylogowanie }
+  alogin: { description: Komendy admina, permission: logowanie.admin }
+permissions:
+  logowanie.admin: { default: op }

@@ -1,0 +1,6 @@
+czas-na-logowanie: 60      # sekundy, potem kick
+max-prob: 3                # zle hasla, potem kick
+min-dlugosc-hasla: 6
+sesja-minuty: 5            # powrot z tego samego IP bez hasla (0 = wylaczone)
+max-kont-na-ip: 3          # 0 = bez limitu
+slepota: true
